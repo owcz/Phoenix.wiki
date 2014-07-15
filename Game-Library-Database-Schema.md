@@ -1,3 +1,4 @@
+#### games
 column name  | type      | description
 -------------|-----------|---------------------
 id           | INTEGER   | 
@@ -5,3 +6,9 @@ title        | TEXT      | <sup>Game title (where do we get it ?)</sup>
 console      | TEXT      | <sup>Should we maintain a list of consoles somewhere ?</sup>
 file_path    | TEXT      | <sup>Full path to the rom file on disk (how about remote files ?)</sup>
 artwork      | TEXT      | <sup>Obtained from artwork scraper using TheGamesDB API</sup>
+
+
+#### schema_version
+column name  | type             | description
+-------------|------------------|---------------------
+version      | INTEGER NOT NULL | <sup>Revision of the schema. For migration</sup>
