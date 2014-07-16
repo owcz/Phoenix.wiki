@@ -2,8 +2,8 @@
 column name  | type      | description
 -------------|-----------|---------------------
 id           | INTEGER   | 
-is_favorite  | BOOLEAN   | 
 title        | TEXT      | <sup>Game title (how do we get it ?)</sup>
+is_favorite  | BOOLEAN   | 
 region       | TEXT      | https://en.wikipedia.org/wiki/GoodTools#Country_codes
 gtcode       | TEXT      | https://en.wikipedia.org/wiki/GoodTools#Standard_codes
 console      | TEXT      | <sup>Should we maintain a list of consoles somewhere ?</sup>
