@@ -2,7 +2,7 @@
 column name  | type      | description
 -------------|-----------|---------------------
 id           | INTEGER   | 
-is_favorite  | BOOLEAN   | <sup>Game title (where do we get it ?)</sup>
+is_favorite  | BOOLEAN   | 
 title        | TEXT      | <sup>Game title (where do we get it ?)</sup>
 console      | TEXT      | <sup>Should we maintain a list of consoles somewhere ?</sup>
 file_path    | TEXT      | <sup>Full path to the rom file on disk (how about remote files ?)</sup>
