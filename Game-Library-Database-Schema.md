@@ -7,9 +7,11 @@ is_favorite  | BOOLEAN   |
 console      | TEXT      | <sup>Should we maintain a list of consoles somewhere ?</sup>
 region       | TEXT      | https://en.wikipedia.org/wiki/GoodTools#Country_codes
 gtcode       | TEXT      | https://en.wikipedia.org/wiki/GoodTools#Standard_codes
-file_path    | TEXT      | <sup>Full path to the rom file on disk (how about remote files ?)</sup>
 time_played  | DATETIME  | 
-artwork      | TEXT      | <sup>Obtained from artwork scraper using TheGamesDB API</sup>
+artwork      | TEXT      | <sup>Path to artwork obtained by scraper using TheGamesDB API</sup>
+directory    | TEXT      | <sup>path to the directory (how about remote dirs ?)</sup>
+filename     | TEXT      | <sup>filename of rom file</sup>
+
 
 * For now, simple algorithm to get game title based on common file name format ? E.g: "Game Title (Region) [!].ext"
 
