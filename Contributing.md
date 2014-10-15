@@ -1,7 +1,4 @@
 # Contributing to project Phoenix
-
-***
-
 There are many ways to contribute to Phoenix, no need to be a hardcore hacker. We are open for everyone!
 
 ## Providing user feedback
