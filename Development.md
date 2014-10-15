@@ -3,3 +3,9 @@
 ***
 
 [[How to build Phoenix|Building]]
+
+[[Contributing|Contributing]]
+
+[[Game Library Database Schema]]
+
+[[Coding Style}]
