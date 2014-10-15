@@ -8,4 +8,4 @@
 
 [[Game Library Database Schema]]
 
-[[Coding Style}]
+[[Coding Style]]
