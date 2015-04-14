@@ -1,9 +1,8 @@
-# Welcome to project Phoenix!
-Phoenix is the beautiful easy to use emulator that fits everyone from OS hacker to casual gamer, our interface follows the elementary os [guidelines](http://elementaryos.org/docs/human-interface-guidelines/).
-It's written in C++ using the Qt5 library, which allows us to make no compromises!
+# Welcome to the Phoenix project Wiki!
+We've designed Phoenix with the hope that it'll be perfect for everyone, whether you're someone who hardly plays videogames, a hardcore gamer, a speedrunner, or even a homebrew programmer!
 
-TL;DR: Phoenix is fast, beautiful and easy to use!
+We're still chugging away towards our alpha release. Stay tuned for more info!
 
-Useful links:
+Check out these links:
 
 [[Development & contribution|Development]]
