@@ -1,0 +1,29 @@
+# Building Phoenix
+
+## Build Phoenix from Qt Creator
+1. Start Qt Creator, open the .pro file
+2. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
+3. Build -> Build All
+4. Copy `Phoenix/databases/systemdatabase.db` to the directory the executable resides:
+    -Windows, Linux: top level of build directory
+    -OS X: Inside of the .app folder: `build-directory/phoenix.app/Contents/MacOS`
+
+## Build Phoenix from the terminal
+1. `git clone https://github.com/team-phoenix/Phoenix.git`
+    - Windows: Use msys shell for this line only, use mingw shell for the remaining steps
+2. `mkdir Phoenix-build`
+3. `cd Phoenix-build`
+4. `qmake ../Phoenix`
+5. `make -j8`
+6. `cd debug`
+7. Copy the system database, cores then launch Phoenix
+    - Windows, Linux: 
+        - `cp ../../Phoenix/databases/systemdatabase.db .`
+        - `mkdir cores`
+            - Copy a set of cores for your platform here
+        - `./phoenix`
+    - OS X: 
+        - `cp ../../Phoenix/databases/systemdatabase.db ./phoenix.app/Contents/MacOS/`
+        - `mkdir ./phoenix.app/Contents/MacOS/cores`
+            - Copy a set of cores for your platform here
+        - `./phoenix.app/Contents/MacOS/phoenix`
