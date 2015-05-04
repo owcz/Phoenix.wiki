@@ -1,5 +1,7 @@
 #Phoenix Coding Style (Obsolete)
 
+## TODO: Change to athairus's .astylerc settings
+
 Phoenix, for the most part, follows the [Qt Coding Style](http://qt-project.org/wiki/Qt_Coding_Style).
 
 The exeptions are as followed:
