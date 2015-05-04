@@ -7,6 +7,7 @@
 4. Copy `Phoenix/databases/systemdatabase.db` to the directory the executable resides:
     - Windows, Linux: top level of build directory
     - OS X: Inside of the .app folder: `build-directory/phoenix.app/Contents/MacOS`
+5. You can now run it.
 
 ## Build Phoenix from the terminal
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
