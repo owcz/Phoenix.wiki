@@ -1,4 +1,4 @@
-#Phoenix Coding Style
+#Phoenix Coding Style (Obsolete)
 
 Phoenix, for the most part, follows the [Qt Coding Style](http://qt-project.org/wiki/Qt_Coding_Style).
 
