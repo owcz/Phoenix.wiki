@@ -1,3 +1,5 @@
+# TODO: Finalize and replace this page with new, simpler schema
+
 #### games
 column name    | type          | description
 ---------------|---------------|---------------------
