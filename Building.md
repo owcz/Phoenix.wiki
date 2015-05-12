@@ -4,7 +4,7 @@
 1. Start Qt Creator, open the .pro file
 2. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 3. Build -> Build All
-4. Copy `Phoenix/databases/systemdatabase.db` to the directory the executable resides:
+4. Copy `Phoenix/databases/systemdatabase.db` and a set of libretro cores (within a folder called `cores`) to the directory the executable resides:
     - Windows, Linux: top level of build directory
     - OS X: Inside of the .app folder: `build-directory/phoenix.app/Contents/MacOS`
 5. You can now run it.
