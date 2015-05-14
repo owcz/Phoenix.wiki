@@ -26,3 +26,5 @@
         - `./qt-linux-opensource-5.X.X-x86[_64]-offline.run`
     - For more info: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
     - If building from terminal, you may want to add the bin directory for your Qt version to your path
+
+## Next step: [[building|Building]]
