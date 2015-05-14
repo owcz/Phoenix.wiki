@@ -4,7 +4,7 @@
 
 Phoenix, for the most part, follows the [Qt Coding Style](http://qt-project.org/wiki/Qt_Coding_Style).
 
-The exeptions are as followed:
+The exeptions are as follows:
 
 ###If Statements
 
