@@ -1,0 +1,15 @@
+# Qt Creator
+
+## astyle
+
+To enforce a consistent code style, athairus has written a `.astylerc` with settings all C/C++ code written for the project will use. You can find it in the root directory of the Phoenix repo.
+
+### Setup
+
+1. Help -> About Plugins...
+2. Check "Beautifier" under C++
+3. Tools -> Options -> Beautifier
+4. Point Qt Creator to your copy of `astyle`
+5. Check the first two options under Options
+6. (Optional) Copy .astylerc to your home folder to make it usable in all Qt Creator projects (and possibly more).
+7. (Optional) Set up a keyboard shortcut to invoke `astyle`
