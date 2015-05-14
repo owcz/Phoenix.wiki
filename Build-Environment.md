@@ -7,8 +7,7 @@
 ### All modern versions (Vista+)
 - Install [MSYS2](https://msys2.github.io/)
 - Update MSYS2 (Use MSYS2 shell)
-    - `pacman -Sy`
-    - `pacman --needed -S bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel`
+    - `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel`
     - Close and reopen msys2 if any packages were updated by this command
     - `pacman -Su`
 - Install dependencies and utilities (Use MSYS2 shell)
