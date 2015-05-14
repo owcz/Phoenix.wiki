@@ -15,6 +15,7 @@
 
 ## Build Phoenix from the terminal
 _Windows: Use the MinGW shell for these steps._
+
 1. `mkdir Phoenix-build`
 2. `cd Phoenix-build`
 3. `qmake ../Phoenix`
