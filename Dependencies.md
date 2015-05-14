@@ -1,4 +1,4 @@
-# Setting up your build environment
+# Dependencies required to build Phoenix
 
 ## Windows
 ### All modern versions (Vista+)
