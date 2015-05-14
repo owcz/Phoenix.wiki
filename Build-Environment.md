@@ -5,7 +5,7 @@
 - Install [MSYS2](https://msys2.github.io/)
 - Update MSYS2 (Use MSYS shell)
     - `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel`
-    - Close and reopen msys2 if any packages were updated by this command
+    - Close and reopen MSYS2 if any packages were updated by this command
     - `pacman -Su`
 - Install dependencies and utilities (Use MSYS shell)
     - `pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make`
