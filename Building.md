@@ -32,3 +32,5 @@ _Windows: Use the MinGW shell for these steps._
         - `mkdir ./phoenix.app/Contents/MacOS/cores`
             - Copy a set of cores for your platform here
         - `./phoenix.app/Contents/MacOS/phoenix`
+
+# Next step: [[Development Environment|Development-Environment]]
