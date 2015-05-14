@@ -1,8 +1,7 @@
 # Setting up your build environment
 
 ## Applies to: 
-- Phoenix pre-alpha (0.x)
-- [Phoenix development branch](https://github.com/team-phoenix/Phoenix) [(git https)](https://github.com/team-phoenix/Phoenix.git)
+- [Phoenix](https://github.com/team-phoenix/Phoenix) [(git https)](https://github.com/team-phoenix/Phoenix.git)
 
 ## Windows
 ### All modern versions (Vista+)
