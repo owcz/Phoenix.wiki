@@ -11,7 +11,7 @@
 
 ## Build Phoenix from the terminal
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
-    - Windows: Use msys shell for this line only, use mingw shell for the remaining steps
+    - Windows: Use the MSYS shell for this line only, use MinGW shell for the remaining steps
 2. `mkdir Phoenix-build`
 3. `cd Phoenix-build`
 4. `qmake ../Phoenix`
