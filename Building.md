@@ -1,5 +1,9 @@
 # Building Phoenix
 
+## Get the source
+1. `git clone https://github.com/team-phoenix/Phoenix.git`
+    - Windows: Use the MSYS shell
+
 ## Build Phoenix from Qt Creator
 1. Start Qt Creator (`/mingw64/bin/qtcreator` from the MSYS shell), open the .pro file
 2. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
@@ -10,14 +14,13 @@
 5. You can now run it.
 
 ## Build Phoenix from the terminal
-1. `git clone https://github.com/team-phoenix/Phoenix.git`
-    - Windows: Use the MSYS shell for this line only, use MinGW shell for the remaining steps
-2. `mkdir Phoenix-build`
-3. `cd Phoenix-build`
-4. `qmake ../Phoenix`
-5. `make -j8`
-6. `cd debug`
-7. Copy the system database, cores then launch Phoenix
+_Windows: Use the MinGW shell for these steps._
+1. `mkdir Phoenix-build`
+2. `cd Phoenix-build`
+3. `qmake ../Phoenix`
+4. `make -j8`
+5. `cd debug`
+6. Copy the system database, cores then launch Phoenix
     - Windows, Linux: 
         - `cp ../../Phoenix/databases/systemdatabase.db .`
         - `mkdir cores`
