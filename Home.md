@@ -7,7 +7,7 @@ We're still chugging away towards our alpha release. Stay tuned for more info!
 Want to contribute? We are in dire need of additional developers at the moment!
 
 ### Write code
-**Wanted:** your pull requests! Check out our [[build environment|Build-Environment]], [[building|Building]] and [[development environment|Development-Environment]] articles to get a dev environment set up so you can get busy hacking away at Phoenix in no time.
+**Wanted:** your pull requests! Check out our [[dependencies|Dependencies]], [[building|Building]] and [[development environment|Development-Environment]] articles to get a dev environment set up so you can get busy hacking away at Phoenix in no time.
 
 ### Get in touch
 We tend to hang out in our development channel on Freenode, #phoenix-dev. Come visit us! Lead developers are ops.
