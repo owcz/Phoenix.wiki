@@ -1,6 +1,8 @@
-# Qt Creator
+# Code specs
+- utf8 encoding, no BOM
+- Aim for 120-width columns. You can go over, but I won't be happy about it >:(
 
-## astyle
+# astyle
 
 To enforce a consistent code style, athairus has written a `.astylerc` with settings all C/C++ code written for the project will use. You can find it in the root directory of the Phoenix repo.
 
