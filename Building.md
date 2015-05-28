@@ -1,5 +1,7 @@
 # Building Phoenix
 
+Note: Make sure you have installed all [[Dependencies|Dependencies]] before building Phoenix.
+
 ## Get the source
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
     - Windows: Use the MSYS shell
