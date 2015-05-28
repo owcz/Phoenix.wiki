@@ -1,6 +1,6 @@
 # Building Phoenix
 
-Note: Make sure you have installed all [[Dependencies|Dependencies]] before building Phoenix.
+Note: Make sure you have installed all [[dependencies|Dependencies]] before building Phoenix.
 
 ## Get the source
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
