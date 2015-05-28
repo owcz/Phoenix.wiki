@@ -10,7 +10,7 @@ Want to contribute? We are in dire need of additional developers at the moment!
 **Wanted:** your pull requests! Check out our [[dependencies|Dependencies]], [[building|Building]] and [[development environment|Development-Environment]] articles to get a dev environment set up so you can get busy hacking away at Phoenix in no time.
 
 ### Design
-We want Phoenix to _look_ as awesome as it is. If you're artistically inclined, come talk to us! We're always interested in fresh ideas.
+We want Phoenix to _look_ as awesome as it runs. If you're artistically inclined, come talk to us! We're always interested in fresh ideas.
 
 ### Get in touch
 We tend to hang out in our development channel on Freenode, #phoenix-dev. Come visit us! Lead developers are ops.
