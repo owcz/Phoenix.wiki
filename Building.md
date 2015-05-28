@@ -17,7 +17,9 @@ Note: Make sure you have installed all [[dependencies|Dependencies]] before buil
 
 ## Build Phoenix from the terminal
 _Windows: Use the MinGW shell for these steps._
+
 _All platforms: You must have the Qt shared libraries on your path in order to actually run from the terminal. Qt Creator will set up these paths automatically so you don't have to._
+
 1. `mkdir Phoenix-build`
 2. `cd Phoenix-build`
 3. `qmake ../Phoenix`
