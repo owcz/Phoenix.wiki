@@ -2,7 +2,7 @@
 Follow these reasonable code specs or your pull request may be held back!
 
 # Code specs
-- LF line endings
+- LF line endings (Windows: Git can be configured to automatically change line endings)
 - utf8 encoding, no BOM
 - Aim for 120-width columns. You can go over, but I won't be happy about it >:(
 
