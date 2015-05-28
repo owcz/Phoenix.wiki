@@ -16,7 +16,7 @@ Note: Make sure you have installed all [[dependencies|Dependencies]] before buil
 5. You can now run it.
 
 ## Build Phoenix from the terminal
-_Windows: Use the MinGW shell for these steps._
+_Windows: Use the MinGW shell (64-bit unless you have a good reason otherwise) for these steps._
 
 _All platforms: You must have the Qt shared libraries on your path in order to actually run from the terminal. Qt Creator will set up these paths automatically so you don't have to._
 
