@@ -2,7 +2,7 @@
 
 ## Windows
 ### All modern versions (Vista+)
-- Install [MSYS2](https://msys2.github.io/)
+- Install [MSYS2](https://msys2.github.io/). Note that this is NOT [MSYS](http://www.mingw.org/wiki/msys)!
 - Update MSYS2 (Use MSYS shell)
     - `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel`
     - Close and reopen the shell if any packages were updated by this command
