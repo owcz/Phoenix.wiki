@@ -12,6 +12,8 @@
 
 ## OS X
 ### All modern versions (10.6+)
+- Install Xcode via the App Store
+- Launch Xcode - Required or Qt 5 installer will complain.
 - Install Qt 5 via the [online installer](http://www.qt.io/download-open-source/)
 - Install libraries via Homebrew or macports
     - Homebrew: `SDL2 libsamplerate`
