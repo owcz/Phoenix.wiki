@@ -4,7 +4,7 @@ Follow these reasonable code specs and style or your pull request may not be mer
 # Code specs
 - LF line endings (Windows: Git can be configured to automatically change line endings)
 - utf8 encoding, no BOM
-- Aim for 120-width columns. You can go over, but I won't be happy about it >:(
+- Aim for 120-width columns. You can just barely go over, but try not to most of the time.
 
 # astyle
 
