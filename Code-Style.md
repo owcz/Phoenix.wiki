@@ -21,12 +21,22 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
 7. (Optional) Set up a keyboard shortcut to invoke `astyle`
 
 # Misc. code style
+- MOC macros like `Q_UNUSED()` should "stick" to the top of function definitions as they are not C++ code.
 - Newlines at the end of files.
 - Two newlines shouldn't be next to each other.
 - Place a newline before and after class scope declarators (`public`, `private`, `public slots`, `signals`, etc.)
 - Pad the inside of a {} pair with newlines if its contents are 3 lines or more.
 
 ## Examples:
+    int foo( int bar ) {
+        Q_UNUSED( bar );
+
+        doSomething();
+        doSomething();
+        doSomething();
+
+    }
+
     if( foo ) {
         bar();
     }
