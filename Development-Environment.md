@@ -1,5 +1,5 @@
 # About
-Follow these reasonable code specs and style or your pull request may be held back!
+Follow these reasonable code specs and style or your pull request may not be merged!
 
 # Code specs
 - LF line endings (Windows: Git can be configured to automatically change line endings)
