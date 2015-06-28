@@ -19,3 +19,20 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
 5. Check the first two options under Options
 6. (Optional) Copy .astylerc to your home folder to make it usable in all Qt Creator projects (and possibly more).
 7. (Optional) Set up a keyboard shortcut to invoke `astyle`
+
+# Misc. code style
+- Place a newline before and after class scope declarators (`public`, `private`, `public slots`, `signals`, etc.)
+- Pad the inside of a {} pair with newlines if its contents are 3 lines or more.
+
+## Examples:
+    if( foo ) {
+        bar();
+    }
+    
+    if( foobar ) {
+        
+        if( barfoo ) {
+            fubar();
+        }
+    
+    }
