@@ -37,4 +37,4 @@ _All platforms: You must have the Qt shared libraries on your path in order to a
             - Copy a set of cores for your platform here
         - `./phoenix.app/Contents/MacOS/phoenix`
 
-# Next step: [[Development Environment|Development-Environment]]
+# Next step: [[Code Style|Code-Style]]
