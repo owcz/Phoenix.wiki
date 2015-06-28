@@ -7,7 +7,7 @@ We're still chugging away towards our alpha release. Stay tuned for more info!
 Want to contribute? We are in dire need of additional developers at the moment!
 
 ### Write code
-**Wanted:** your pull requests! Check out our **[[dependencies|Dependencies]] (start here)**, [[building|Building]] and [[development environment|Development-Environment]] articles to get a dev environment set up so you can get busy knocking out all those enhancements in our issues tracker or add something we didn't even think of!
+**Wanted:** your pull requests! Check out our **[[dependencies|Dependencies]] (start here)**, [[building|Building]] and [[code style|Code-Style]] articles to get a dev environment set up so you can get busy knocking out all those enhancements in our issues tracker or add something we didn't even think of!
 
 ### Design
 We want Phoenix to _look_ as awesome as it runs. If you're artistically inclined, come talk to us! We're always interested in fresh ideas.
