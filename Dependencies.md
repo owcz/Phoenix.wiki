@@ -14,7 +14,7 @@
 ### All modern versions (10.6+)
 - Install Xcode and launch at least once
 - Install Qt 5 via the [online installer](http://www.qt.io/download-open-source/)
-- Install libraries via Homebrew or macports
+- Install libraries via Homebrew or MacPorts
     - Homebrew: `SDL2 libsamplerate`
 
 ## Linux
