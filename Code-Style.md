@@ -12,7 +12,7 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
 
 ### Setup
 
-1. Help -> About Plugins...; on **OSX**, ( Qt Creator-> About Plugins...)
+1. **Windows, Linux**: Help -> About Plugins... **OS X**: Qt Creator-> About Plugins...
 2. Check "Beautifier" under C++
 3. Tools -> Options -> Beautifier
 4. Point Qt Creator to your copy of `astyle`
