@@ -1,5 +1,8 @@
 # Dependencies required to build Phoenix
 
+## NOTE!
+At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may break in the future. Always pick 64-bit variants if given the choice!
+
 ## Windows
 ### All modern versions (Vista+)
 - Install [MSYS2](https://msys2.github.io/). Note that this is NOT [MSYS](http://www.mingw.org/wiki/msys)!
