@@ -4,8 +4,9 @@ Note: Make sure you have installed all [[dependencies|Dependencies]] before buil
 
 ## Get the source
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
-2. `git submodule init`
-3. `git submodule update`
+2. `cd Phoenix`
+3. `git submodule init`
+4. `git submodule update`
     - Windows: Use the MSYS shell
 
 ## Build Phoenix from Qt Creator
