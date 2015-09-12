@@ -7,11 +7,21 @@ At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may bre
 ### All modern versions (Vista+)
 - Install [MSYS2](https://msys2.github.io/). Note that this is NOT [MSYS](http://www.mingw.org/wiki/msys)!
 - Update MSYS2 (Use MSYS shell)
-    - `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel`
-    - Close and reopen the shell if any packages were updated by this command
-    - `pacman -Su`
+```bash 
+pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel
+```
+
+  - Close and reopen the shell if any packages were updated by this command
+
+
+```bash 
+pacman -Su
+```
 - Install dependencies and utilities (Use MSYS shell)
-    - `pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make`
+   
+```bash 
+pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make
+```
 
 ## OS X
 ### All modern versions (10.6+)
@@ -22,13 +32,19 @@ At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may bre
 
 ## Linux
 ### Debian based (aptitude, Debian/Ubuntu/ElementaryOS)
-- `sudo apt-get install build-essential git mesa-common-dev libglu1-mesa-dev libsdl2-dev libsamplerate0-dev`
+```bash 
+sudo apt-get -y install build-essential git mesa-common-dev libglu1-mesa-dev libsdl2-dev libsamplerate0-dev
+```
+
 - Install Qt 5 via the [online installer](http://www.qt.io/download-open-source/)
     - Qt from Ubuntu package manager out of date at time of writing
     - Make the installer executable, then run it:
-        - `chmod +x qt-linux-opensource-5.X.X-x86[_64]-offline.run`
-        - `./qt-linux-opensource-5.X.X-x86[_64]-offline.run`
-    - For more info: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
-    - If building from terminal, you may want to add the bin directory for your Qt version to your path
+
+````bash
+chmod +x qt-linux-opensource-5.X.X-x86[_64]-offline.run
+./qt-linux-opensource-5.X.X-x86[_64]-offline.run
+````
+- For more info: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
+- If building from terminal, you may want to add the bin directory for your Qt version to your path
 
 # Next step: [[Building|Building]]
