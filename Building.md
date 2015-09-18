@@ -14,9 +14,10 @@ Note: Make sure you have installed all [[dependencies|Dependencies]] before buil
 2. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 3. Add an extra build step: Projects -> Build Steps -> Add Build Step -> Make -> Make arguments: install
 4. Build -> Build All
-5. Copy a set of libretro cores (within a folder called `cores`) to the directory the executable resides:
-    - Windows, Linux: top level of build directory
-    - OS X: Inside of the .app folder: `build-directory/phoenix.app/Contents/MacOS`
+5. Copy a set of libretro cores to the following location:
+    - Windows: `C:/Program Files/Libretro/Cores`
+    - OS X: `/usr/local/lib/libretro`
+    - Linux: `/usr/lib/libretro`
 6. You can now run it.
 
 ## Build Phoenix from the terminal
@@ -30,14 +31,6 @@ _All platforms: You must have the Qt shared libraries on your path in order to a
 4. `make -j8`
 5. `make install`
 6. `cd debug`
-7. Copy some cores, then launch Phoenix
-    - Windows, Linux: 
-        - `mkdir cores`
-            - Copy a set of cores for your platform here
-        - `./phoenix`
-    - OS X: 
-        - `mkdir ./phoenix.app/Contents/MacOS/cores`
-            - Copy a set of cores for your platform here
-        - `./phoenix.app/Contents/MacOS/phoenix`
+7. Make sure you've followed step 5 from the above section (copying cores), and you can launch Phoenix! (`./phoenix`)
 
 # Next step: [[Code Style|Code-Style]]
