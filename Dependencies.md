@@ -6,7 +6,7 @@ At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may bre
 ## Windows
 ### All modern versions (Vista+)
 - Install [MSYS2](https://msys2.github.io/). Note that this is NOT [MSYS](http://www.mingw.org/wiki/msys)!
-- Update MSYS2 (Use MSYS shell)
+- Update MSYS2 (Use MSYS2 shell)
 ```bash 
 pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel
 ```
