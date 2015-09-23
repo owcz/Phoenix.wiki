@@ -3,7 +3,7 @@
 Note: Make sure you have installed all [[dependencies|Dependencies]] before building Phoenix.
 
 ## Get the source
-Windows: Use the MSYS shell
+_Windows: Use the MSYS shell_
 
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
 1. `cd Phoenix`
