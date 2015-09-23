@@ -15,7 +15,7 @@ _Windows: Use the MSYS shell_
 1. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 1. Add an extra build step: Projects -> Build Steps -> Add Build Step -> Make -> Make arguments: install
 1. Build -> Build All
-1. Copy a set of [libretro cores](http://buildbot.libretro.com/stable/archive/stable/) to the following location:
+1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/stable/archive/stable/) to the following location:
     - Windows (.dll files): `C:/Program Files/Libretro/Cores`
     - OS X (.dylib files): `/usr/local/lib/libretro`
     - Linux (.so files): `/usr/lib/libretro`
