@@ -3,11 +3,12 @@
 Note: Make sure you have installed all [[dependencies|Dependencies]] before building Phoenix.
 
 ## Get the source
+Windows: Use the MSYS shell
+
 1. `git clone https://github.com/team-phoenix/Phoenix.git`
 1. `cd Phoenix`
 1. `git submodule init`
 1. `git submodule update`
-    - Windows: Use the MSYS shell
 
 ## Build Phoenix from Qt Creator
 1. Start Qt Creator (Windows: `/mingw64/bin/qtcreator` from the MSYS shell), open the .pro file
