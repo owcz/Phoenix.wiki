@@ -14,10 +14,7 @@ _Windows: Use the MSYS shell_
 1. Start Qt Creator (Windows: `/mingw64/bin/qtcreator` from the MSYS shell, see note at bottom), open the .pro file
 1. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 1. Build -> Build All
-1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/stable/archive/stable/) to the following location:
-    - Windows (.dll files): `C:/Program Files/Libretro/Cores`
-    - OS X (.dylib files): `/usr/local/lib/libretro`
-    - Linux (.so files): `/usr/lib/libretro`
+1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/stable/archive/stable/) to the `cores` directory next to the executable
 1. You can now run it.
 
 ## Build Phoenix from the terminal
@@ -31,7 +28,7 @@ _All platforms: You must have the Qt shared libraries on your path in order to a
 1. `qmake ../Phoenix`
 1. `make -j8`
 1. `cd debug`
-1. Make sure you've followed step 5 from the above section (copying cores), and you can launch Phoenix! (`./phoenix`)
+1. Make sure you've followed step 4 from the above section (copying cores), and you can launch Phoenix! (`./phoenix`)
 
 ## NOTE: Qt Creator on Windows
 If you want to launch Qt Creator from a shortcut, be aware that the `PATH` variable Qt Creator will spawn with won't have the MSYS2 bin directory (`C:\msys2\usr\bin`), which will prevent you from building the frontend. To fix this, go to `Tools -> Options -> Build & Run -> Kits` and, *for the `(default)` kit*, `Change...` the `Environment` to include this: 
