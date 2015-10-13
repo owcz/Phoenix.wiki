@@ -8,14 +8,14 @@ Installed mode: Store user data in the user's home folder:
 
 # Building
 
-To build the portable version of Phoenix into PREFIX: 
+To copy the portable version of Phoenix into PREFIX: 
 ```
 qmake /path/to/source PREFIX=/path/to/prefix
 make
 make portable
 ```
 
-To build the installed version of Phoenix into PREFIX: 
+To copy the installed version of Phoenix into PREFIX: 
 ```
 qmake /path/to/source PREFIX=/path/to/prefix
 make
