@@ -25,7 +25,7 @@ _All platforms: You must have the Qt shared libraries on your path in order to a
 1. (from Phoenix) `cd ..`
 1. `mkdir Phoenix-build`
 1. `cd Phoenix-build`
-1. `qmake ../Phoenix`
+1. `qmake ../Phoenix -r`
 1. `make -j8`
 1. `cd debug`
 1. Make sure you've followed step 4 from the above section (copying cores), and you can launch Phoenix! (`./phoenix`) *(OS X: Run the binary from within the .app folder, or just run the .app (`start Phoenix.app`))*
