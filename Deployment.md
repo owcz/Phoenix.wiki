@@ -1,5 +1,5 @@
 # Versions
-Portable mode: Store user data in a folder called `userdata`
+Portable mode: Store user data in a folder called `userdata` in the same folder as the executable
 
 Installed mode: Store user data in the user's home folder:
 - Windows: `C:/Users/<USER>/AppData/Local/Phoenix`
