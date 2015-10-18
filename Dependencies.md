@@ -13,7 +13,7 @@ _NOTE: The build files for this project assume you will install MSYS2 to the def
 pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel
 ```
 
-  - Close and reopen the shell if any packages were updated by this command
+  - Close and reopen the shell if any packages were updated by that command. Next,
 
 
 ```bash 
