@@ -19,7 +19,7 @@ pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime msys2-runtime-devel
 ```bash 
 pacman -Su
 ```
-- Install dependencies and utilities (Use MSYS shell)
+- Install dependencies and utilities (Use MSYS2 shell)
    
 ```bash 
 pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make
