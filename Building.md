@@ -12,7 +12,7 @@ _Windows: Use the MSYS shell_
 1. Start Qt Creator (Windows: `/mingw64/bin/qtcreator` from the MSYS shell, see note at bottom), open the .pro file
 1. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 1. Build -> Build All
-1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/stable/archive/stable/) to the `cores` directory next to the executable
+1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/nightly/) to the `cores` directory next to the executable (see tip below)
 1. You can now run it.
 
 ## Build Phoenix from the terminal
@@ -33,5 +33,17 @@ If you want to launch Qt Creator from a shortcut, be aware that the `PATH` varia
 ```
 PATH=C:\msys64\usr\bin;${PATH}
 ```
+
+## TIP: Libretro cores
+To grab the latest nightly (highly recommended), navigate to:
+
+Windows: http://buildbot.libretro.com/nightly/windows/x86_64/latest/
+
+OS X: http://buildbot.libretro.com/nightly/apple/osx/x86_64/
+
+Linux: http://buildbot.libretro.com/nightly/linux/x86_64/
+
+...check the box next to "latest" (put your mouse over it first) then hit the download button on the top left. 
+Extract the zip, then extract all the cores out of their archive files. Copy these cores (*.dll, *.dylib or *.so) to the proper place next to the Phoenix executable (Windows, Linux: `Cores` OS X: `Phoenix.app/Contents/MacOS/Cores`)
 
 # Next step: [[Code Style|Code-Style]]
