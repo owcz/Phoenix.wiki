@@ -37,7 +37,7 @@ PATH=C:\msys64\usr\bin;${PATH}
 ## TIP: Libretro cores
 To grab the latest nightly (highly recommended), navigate to:
 
-Windows: http://buildbot.libretro.com/nightly/windows/x86_64/latest/
+Windows: http://buildbot.libretro.com/nightly/windows/x86_64/
 
 OS X: http://buildbot.libretro.com/nightly/apple/osx/x86_64/
 
