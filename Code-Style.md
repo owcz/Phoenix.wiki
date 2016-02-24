@@ -43,9 +43,10 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
     if( foobar ) {
         if( barfoo ) {
             fubar();
-        }
-        else {
+        } else {
             // Execute secret code
             *( int * )( 0 ) = 0xDEADBEEF;
         }
+
+        barfoo();
     }
