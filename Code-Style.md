@@ -25,7 +25,6 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
 - Newlines at the end of files.
 - Two newlines shouldn't be next to each other.
 - Place a newline before and after class scope declarators (`public`, `private`, `public slots`, `signals`, etc.)
-- Pad the inside of a {} pair with newlines if its contents are 3 lines or more.
 
 ## Examples:
     int foo( int bar ) {
@@ -42,9 +41,10 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
     }
     
     if( foobar ) {
-        
         if( barfoo ) {
             fubar();
         }
-    
+        else {
+            *(int *)(0) = 0xDEADBEEF;
+        }
     }
