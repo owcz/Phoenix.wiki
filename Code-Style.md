@@ -45,6 +45,7 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
             fubar();
         }
         else {
+            // Execute secret code
             *( int * )( 0 ) = 0xDEADBEEF;
         }
     }
