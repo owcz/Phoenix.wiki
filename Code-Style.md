@@ -45,6 +45,6 @@ To enforce a consistent code style, athairus has written a `.astylerc` with sett
             fubar();
         }
         else {
-            *(int *)(0) = 0xDEADBEEF;
+            *( int * )( 0 ) = 0xDEADBEEF;
         }
     }
