@@ -26,7 +26,7 @@ _All platforms: You must have the Qt shared libraries on your path in order to a
 1. `qmake ../Phoenix -r`
 1. `make -j8`
 1. `cd debug`
-1. Make sure you've followed step 4 from the above section (copying cores), and you can launch Phoenix! (`./phoenix`) *(OS X: Run the binary from within the .app folder, or just run the .app (`start Phoenix.app`))*
+1. Make sure you've followed step 4 from the above section (copying cores), and you can launch Phoenix directly from the terminal! (`./phoenix`) *(OS X: Run the binary from within the .app folder, or just run the .app (`start Phoenix.app`))*
 
 ## NOTE: Qt Creator on Windows
 If you want to launch Qt Creator from a shortcut, be aware that the `PATH` variable Qt Creator will spawn with won't have the MSYS2 bin directory (`C:\msys2\usr\bin`), which will prevent you from building the frontend. To fix this, go to `Tools -> Options -> Build & Run -> Kits` and, *for the `(default)` kit*, `Change...` the `Environment` to include this: 
