@@ -9,7 +9,7 @@ _Windows: Use the MSYS shell_
 1. `cd Phoenix`
 
 ## Build Phoenix from Qt Creator
-1. Start Qt Creator (Windows **from the MSYS shell**: `/mingw64/bin/qtcreator`, see note at bottom), open the .pro file
+1. Start Qt Creator (Windows: **from the MSYS shell**: `/mingw64/bin/qtcreator`, see note at bottom), open the .pro file
 1. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 1. Build -> Build All
 1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/nightly/) to the `cores` directory next to the executable (see tip below)
