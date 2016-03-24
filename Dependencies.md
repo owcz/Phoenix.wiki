@@ -1,7 +1,7 @@
 # Dependencies required to build Phoenix
 
 ## NOTE!
-At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may break in the future. Always pick 64-bit variants if given the choice!
+At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may work but will definitely break in the future. Always pick 64-bit variants if given the choice!
 
 ## Windows
 ### All modern versions (Vista+)
