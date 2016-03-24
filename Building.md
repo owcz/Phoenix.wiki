@@ -5,6 +5,8 @@ Note: Make sure you have installed all [[dependencies|Dependencies]] before buil
 ## Get the source
 _Windows: Use the MSYS shell_
 
+_OS X, Linux: Use the console/terminal_
+
 1. `git clone --recursive https://github.com/team-phoenix/Phoenix.git`
 1. `cd Phoenix`
 
@@ -18,15 +20,16 @@ _Windows: Use the MSYS shell_
 ## Build Phoenix from the terminal
 _Windows: Use the MinGW-w64 shell_
 
-_All platforms: You must have the Qt shared libraries on your path in order to actually run from the terminal. Qt Creator will set up these paths automatically so you don't have to. Why not try building from that instead?_
+_OS X, Linux: You must have the Qt 5 shared libraries on your path in order to run Phoenix from the terminal. Qt Creator will set up these paths automatically so you don't have to. Why not try building/running from that instead?_
 
 1. (from Phoenix) `cd ..`
 1. `mkdir Phoenix-build`
 1. `cd Phoenix-build`
 1. `qmake ../Phoenix -r`
 1. `make -j8`
-1. `cd debug`
-1. Make sure you've followed step 4 from the above section (copying cores), and you can launch Phoenix directly from the terminal! (`./phoenix`) *(OS X: Run the binary from within the .app folder, or just run the .app (`start Phoenix.app`))*
+1. `cd frontend`
+1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/nightly/) to the `cores` directory next to the executable (see tip below)
+1. Launch Phoenix. Windows, Linux: `./phoenix` OS X: `start Phoenix.app`
 
 ## NOTE: Qt Creator on Windows
 If you want to launch Qt Creator from a shortcut, be aware that the `PATH` variable Qt Creator will spawn with won't have the MSYS2 bin directory (`C:\msys2\usr\bin`), which will prevent you from building the frontend. To fix this, go to `Tools -> Options -> Build & Run -> Kits` and, *for the `(default)` kit*, `Change...` the `Environment` to include this: 
