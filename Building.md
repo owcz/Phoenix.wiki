@@ -29,7 +29,7 @@ _OS X, Linux: You must have the Qt 5 shared libraries on your path in order to r
 1. `make -j8`
 1. `cd frontend`
 1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/nightly/) to the `cores` directory next to the executable (see tip below)
-1. Launch Phoenix. Windows: `./Phoenix.exe` Linux: `./phoenix` OS X: `start Phoenix.app`
+1. Launch Phoenix. Windows: `./Phoenix.exe` Linux: `./phoenix` OS X: `open -a Phoenix.app`
 
 ## NOTE: Qt Creator on Windows
 If you want to launch Qt Creator from a shortcut, be aware that the `PATH` variable Qt Creator will spawn with won't have the MSYS2 bin directory (`C:\msys2\usr\bin`), which will prevent you from building the frontend. To fix this, go to `Tools -> Options -> Build & Run -> Kits` and, *for the `(default)` kit*, `Change...` the `Environment` to include this: 
