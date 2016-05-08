@@ -15,7 +15,7 @@ _OS X, Linux: Use the console/terminal_
 1. You will be asked to create a build directory for Phoenix's build files and executable to reside. The default is fine!
 1. Build -> Build All
 1. Copy a set of 64-bit [libretro cores](http://buildbot.libretro.com/nightly/) to the `cores` directory next to the executable (see tip below)
-1. You can now run it.
+1. You can now run it from Qt Creator or from the terminal. (Windows: You must run it from the MINGW shell or Qt Creator, you cannot launch it in Explorer without putting the right folder in your `PATH`)
 
 ## Build Phoenix from the terminal
 _Windows: Use the MinGW-w64 shell_
