@@ -3,6 +3,13 @@
 **FIXME: Applies only to branch feature-pipeline**
 
 # Prerequisites
+- Phoenix source
+    - `git clone --recursive https://github.com/team-phoenix/Phoenix.git`
+- One of the following:
+    - [Visual Studio 2015 Community](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409) 
+        - [Qt 5](http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-msvc2015_64-5.6.0.exe) 
+        - libsamplerate-0.1.8.7z ([MEGA](https://mega.nz/#!4d4TlLra!1_sjbeJHWy8A7vGmvipZyA3YIG30RvFeVgVPGlE6Rz8) | [Dropbox](https://dl.dropboxusercontent.com/u/6484779/libsamplerate-0.1.8.7z))
+    - [MSYS2](https://msys2.github.io/)
 
 # Visual Studio (recommended if you just want to get Phoenix working)
 From C:\path\to\source:
@@ -10,8 +17,7 @@ From C:\path\to\source:
 	1. mkdir build && cd build
 	2. qmake -spec win32-msvc2015 -tp vc -recursive ..
 		a. Do this from cmd with C:\path\to\Qt\bin in your PATH
-		b. Pretty sure msys2 one is broken for making msvc projects?
-	3. Open VS project file
+	3. Open phoenix.sln
 		a. Frontend project ("Phoenix"): 
 			i. Don't run touch command (not on PATH)
 				1) Go to Properties->Build Events->Post-Build Event->Use In Build
