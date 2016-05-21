@@ -7,7 +7,7 @@
     - `git clone --recursive https://github.com/team-phoenix/Phoenix.git`
 - One of the following:
     - [Visual Studio 2015 Community](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409) 
-        - [Qt 5](http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-msvc2015_64-5.6.0.exe) 
+        - [Qt 5.6.0 vc140](http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-msvc2015_64-5.6.0.exe) 
         - libsamplerate-0.1.8.7z ([MEGA](https://mega.nz/#!4d4TlLra!1_sjbeJHWy8A7vGmvipZyA3YIG30RvFeVgVPGlE6Rz8) | [Dropbox](https://dl.dropboxusercontent.com/u/6484779/libsamplerate-0.1.8.7z))
     - [MSYS2](https://msys2.github.io/)
 
