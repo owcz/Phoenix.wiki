@@ -7,7 +7,7 @@
     - `git clone --recursive https://github.com/team-phoenix/Phoenix.git`
 - One of the following:
     - [Visual Studio 2015 Community](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409) 
-        - [Qt 5.6.0 msvc2015 x64](http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-msvc2015_64-5.6.0.exe) 
+        - [Qt 5.6.0 msvc2015 x64](http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-msvc2015_64-5.6.0.exe) (NOTE: Requires Visual Studio 2013 redistributable - [link](https://www.microsoft.com/en-us/download/details.aspx?id=40784))
         - libsamplerate-0.1.8.7z ([MEGA](https://mega.nz/#!4d4TlLra!1_sjbeJHWy8A7vGmvipZyA3YIG30RvFeVgVPGlE6Rz8) | [Dropbox](https://dl.dropboxusercontent.com/u/6484779/libsamplerate-0.1.8.7z))
     - [MSYS2](https://msys2.github.io/)
         - `git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make`
