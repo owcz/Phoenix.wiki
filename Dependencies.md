@@ -26,6 +26,9 @@ pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86
 ```
 
 ## OS X
+
+**NOTE: Qt 4 packages are known to conflict with Qt 5 and prevent Phoenix from building. Please uninstall these packages before trying to build Phoenix.**
+
 ### All modern versions (10.6+)
 - Install Xcode and launch at least once
 - Install Qt 5 via the [online installer](http://www.qt.io/download-open-source/)
@@ -33,6 +36,9 @@ pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86
     - Homebrew: `SDL2 libsamplerate`
 
 ## Linux
+
+**NOTE: Qt 4 packages are known to conflict with Qt 5 and prevent Phoenix from building. Please uninstall these packages before trying to build Phoenix.**
+
 ### Debian based (aptitude, Debian/Ubuntu/ElementaryOS)
 ```bash 
 sudo apt-get -y install build-essential git mesa-common-dev libglu1-mesa-dev libsdl2-dev libsamplerate0-dev
