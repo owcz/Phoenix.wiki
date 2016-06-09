@@ -1,8 +1,6 @@
 # Welcome to the Phoenix project Wiki!
 We've designed Phoenix with the hope that it'll be perfect for everyone, whether you're someone who hardly plays videogames, a hardcore gamer, a speedrunner, or even a homebrew programmer!
 
-We're still chugging away towards our pre-alpha release. Stay tuned for more info!
-
 ## Developers
 Want to contribute? We are in dire need of additional developers at the moment!
 
