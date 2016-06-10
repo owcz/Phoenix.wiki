@@ -3,6 +3,7 @@
    - OS X: 10.8 (10.7 may work, unable to confirm on hardware, crashes on a VM)
    - Linux: Any semi-modern distro (~last 4 years)
      - Ubuntu: libgstreamer0.10-0 libsamplerate0 libsdl2-2.0-0 
+     - Check build guide on wiki for a fuller list.
  - Usage
    - Adding games: Press the ( + ) button at the bottom and choose games to import. Normal ROM files and .zip files are supported. Phoenix may freeze for a bit at the end of a long scan while all the games are written to the user database on-disk. Your library is located at "User Data/userdata.sqlite". We currently use OpenEmu's OpenVGDB to match games. Only exact matches will give you artwork. Games that match to multiple systems (as opposed to just one) will not be added to the library at this time.
    - Changing cores: Click the settings gear on the bottom and choose "Library". Read the directions.
