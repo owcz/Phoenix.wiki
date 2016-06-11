@@ -12,7 +12,7 @@
      - Click the settings gear on the bottom and choose "Input". 
      - The keyboard cannot be remapped at this time. Do not attempt to remap the keyboard or remapping will not work again until you restart Phoenix ([#266](https://github.com/team-phoenix/Phoenix/issues/266)). 
      - Choose the controller model you want to set the bindings for. Double-check this! Pressing any button for that model will make the red bar turn green. Calibrate your analog sticks by clicking "Detect Center" down below. Make sure your analog sticks are centered when you click this. 
-     - Click on a button (A, B, X, Y, etc) and press the corresponding button on your controller. You should see the right part of the button change based on what you pressed. You cannot rebind another button until the one you've selected has been rebound. For axes, X+ is right, X- is left, Y+ is up, Y- is down.
+     - Click on a button (A, B, X, Y, etc) and press the corresponding button on your controller. You should see the right part of the button change based on what you pressed. You cannot rebind another button until the one you've selected has been rebound. For axes, X is left/right, Y is up/down.
      - This entire page will be reworked in the future to be more user-friendly.
    - Keyboard shortcuts: F = Fullscreen toggle, V = VSync toggle (Note: Animations will run very quickly when VSync is off), G = Pause toggle
  - Known Issues
