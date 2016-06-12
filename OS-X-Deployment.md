@@ -1,3 +1,5 @@
+# DRAFT
+
   - Make sure SDL2 is built for 10.7+
     - Uninstall if necessary first
     - `brew edit SDL2`
