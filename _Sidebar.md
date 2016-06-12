@@ -6,5 +6,5 @@
 - [[Dependencies|Dependencies]]
 - [[Building|Building]]
 
-[[Architectural overview|Phoenix-Architecture]]
+## [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
