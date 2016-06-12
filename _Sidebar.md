@@ -3,3 +3,5 @@
 
 # Developers
 [[Build guide|Dependencies]]
+
+[[Architectural overview|Phoenix-Architecture]]
