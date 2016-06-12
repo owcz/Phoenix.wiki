@@ -1,10 +1,10 @@
-# Knowledgebase
+## Knowledgebase
 [[Surface Pro Guide|Surface-Pro-Book-Guide]]
 
-# Developers
-## Build Guide
+## Developers
+### Build Guide
 - [[Dependencies|Dependencies]]
 - [[Building|Building]]
 
-## [[Architectural overview|Phoenix-Architecture]]
+### [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
