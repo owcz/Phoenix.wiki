@@ -5,3 +5,4 @@
 [[Build guide|Dependencies]]
 
 [[Architectural overview|Phoenix-Architecture]]
+- [[Pipeline tree|Pipeline-tree]]
