@@ -1,6 +1,4 @@
-**NOTE: This guide is incomplete**
-
-**FIXME: Applies only to branch feature-pipeline**
+# DRAFT
 
 # Prerequisites
 - Phoenix source
