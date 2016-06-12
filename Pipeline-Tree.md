@@ -1,7 +1,7 @@
 # DRAFT
 
 # Node API
-To make Phoenix's backend both efficient and facilitate rapid iteration an internal API was developed called the Node API. Each `Node` is considered a flexible building block that, together with other `Nodes`, create a pipeline tree. 
+To make Phoenix's backend efficient and to facilitate rapid iteration an internal API was developed called the Node API. Each `Node` is considered a flexible building block that, together with other `Nodes`, create a pipeline tree. 
 
 The API itself is fairly simple. There are two pairs of signals/slots: a fast and slow pair. The fast pair `dataIn/dataOut` pass pointers around with mutexes (along with an enum `DataType`) to allow for thread-safe access to buffers between nodes without having to heap-allocate anything *per-heartbeat*. The slow pair `commandIn/commandOut` use `QVariant` to hold information along with an enum `Command`, meant to be easier to work with.
 
