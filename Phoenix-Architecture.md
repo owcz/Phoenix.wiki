@@ -1,7 +1,7 @@
 # DRAFT
 
 # Overview
-Phoenix is divided into two main components: a frontend and backend. The frontend's main job is to manage the UI and game library. The backend contains QML components related to emulation: the emulation core, controller input, audio/video output, etc.
+Phoenix is divided into two main components: a frontend and backend. The frontend's main job is to manage the UI and game library. The backend *draws* the UI and contains QML components related to emulation: the emulation core, controller input, audio/video output, etc.
 
 ## Frontend
 Phoenix uses Qt's features extensively to make development easier and quicker. As it is the entry point to the application the frontend contains `main()` and builds to an executable. It handles:
