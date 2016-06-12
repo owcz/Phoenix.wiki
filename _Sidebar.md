@@ -7,6 +7,7 @@
 Build Guide
 - [[Dependencies|Dependencies]]
 - [[Building|Building]]
+- [[Portable and Installed mode|Portable-and-Installed-mode]]
 
 [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
