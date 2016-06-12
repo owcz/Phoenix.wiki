@@ -1,3 +1,5 @@
+## [Wiki Home](https://github.com/team-phoenix/Phoenix/wiki)
+
 ## Knowledgebase
 [[Surface Pro Guide|Surface-Pro-Book-Guide]]
 
