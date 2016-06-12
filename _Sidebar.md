@@ -2,7 +2,9 @@
 [[Surface Pro Guide|Surface-Pro-Book-Guide]]
 
 # Developers
-[[Build guide|Dependencies]]
+## Build Guide
+- [[Dependencies|Dependencies]]
+- [[Building|Building]]
 
 [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
