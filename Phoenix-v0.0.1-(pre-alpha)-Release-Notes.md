@@ -9,6 +9,7 @@
    - Changing cores: Click the settings gear on the bottom and choose "Library". Read the directions.
    - Default keyboard mappings: Check input settings (see next item)
    - Remapping input: 
+     - Be careful, this is buggy and incomplete! Read these directions carefully!
      - Click the settings gear on the bottom and choose "Input". 
      - The keyboard cannot be remapped at this time. Do not attempt to remap the keyboard or remapping will not work again until you restart Phoenix ([#266](https://github.com/team-phoenix/Phoenix/issues/266)). 
      - Choose the controller model you want to set the bindings for. Double-check this! Pressing any button for that model will make the red bar turn green. Calibrate your analog sticks by clicking "Detect Center" down below. Make sure your analog sticks are centered when you click this. 
