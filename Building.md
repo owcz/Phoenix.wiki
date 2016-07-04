@@ -1,4 +1,4 @@
-**Note: Phoenix has switched to CMake. You'll need 3.6.0 or newer to build Phoenix.**
+**Note: Phoenix has switched to CMake. You'll need 3.6.0 or newer to build Phoenix. This guide has not been updated yet.**
 # Building Phoenix
 
 Note: Make sure you have installed all [[dependencies|Dependencies]] before building Phoenix.
