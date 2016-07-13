@@ -18,6 +18,7 @@
    - Keyboard shortcuts: F = Fullscreen toggle, V = VSync toggle (Note: Animations will run very quickly when VSync is off), G = Pause toggle
  - Known Issues
    - Audio will probably crackle, there are many performance bottlenecks to work out.
+   - All controllers are hard-wired to player 1.
    - [#61](https://github.com/team-phoenix/Phoenix/issues/61) Smooth scrolling is functional, but somewhat clunky when scrolling quickly with a standard scroll wheel
    - [#226](https://github.com/team-phoenix/Phoenix/issues/226) Scrollbars are non-interactive.
    - [#277](https://github.com/team-phoenix/Phoenix/issues/277) Changes to the core settings will revert when they're scrolled off-screen and scrolled back in. The changes are saved to disk and will show up correctly when restarting Phoenix. This is only a visual bug.
