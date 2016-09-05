@@ -1,6 +1,6 @@
 1. Clone `git://anongit.freedesktop.org/gstreamer/gst-template.git`
 1. Using the shell (bash/msys/msys2 on Windows) go to `gst-template/gst-plugin/src`
-1. `REAL_NAME=athairus EMAIL_ADDRESS=athairus@gmail.com ../tools/make_element LibretroElement`
+1. `REAL_NAME=YourName EMAIL_ADDRESS=YourEmail@gmail.com ../tools/make_element LibretroElement`
 1. .c and .h should appear in the folder from step 2
 1. Copy to `Phoenix/backend/gstreamer/element/whatever.*`
 1. Add to the `CMakeLists.txt` file in that folder
