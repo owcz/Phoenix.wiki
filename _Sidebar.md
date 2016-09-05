@@ -11,3 +11,6 @@ Build Guide
 
 [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
+
+GStreamer
+- [[Create a new element|Create-a-new-element]]
