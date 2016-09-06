@@ -8,3 +8,4 @@
 1. Change .h to `#pragma once`
 1. Add `#include "version.h"` to `whatever.c`
 1. Change `VERSION` (whatever.c:279) to `PHOENIX_VER_STR`
+1. Fill out metadata at `gst_element_class_set_details_simple` and `GST_PLUGIN_DEFINE`
